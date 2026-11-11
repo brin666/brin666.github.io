@@ -1,0 +1,7 @@
+.skillbridge-motion-visual { background: #f5f5f2; }
+.skillbridge-motion-visual img,
+.skillbridge-motion-visual video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.skillbridge-motion-visual video { opacity: 0; transition: opacity .16s ease; pointer-events: none; }
+.skillbridge-motion-visual[data-video-state="playing"] video,
+.skillbridge-motion-visual[data-video-state="ended"] video { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .skillbridge-motion-visual video { display: none; transition: none; } }

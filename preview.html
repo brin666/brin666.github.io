@@ -6,6 +6,8 @@
     <meta name="color-scheme" content="light" />
     <title>百乐 · 项目、Demo、Skill 与文章</title>
     <link rel="stylesheet" href="./assets/physics-engine-card/card.css" />
+    <link rel="stylesheet" href="./assets/skillbridge-motion/card.css" />
+    <link rel="stylesheet" href="./assets/plasmolysis-motion/card.css" />
     <script src="./assets/physics-engine-card/runtime.js" defer></script>
     <script src="./preview.js?v=skill-github-20261013" defer></script>
     <script type="module" crossorigin src="./assets/preview-ClaGMzeF.js"></script>
@@ -44,6 +46,32 @@
 
         <section class="projects content-panel" id="projects" role="tabpanel" aria-labelledby="tab-projects">
           <div class="section-heading"><span class="section-index">01</span><span class="section-slash">/</span><h2 id="projects-title">项目</h2></div>
+
+          <article class="project-showcase skillbridge-project-showcase" aria-labelledby="skillbridge-title">
+            <div class="project-visual skillbridge-motion-visual" data-project-video-cover aria-hidden="true">
+              <img src="./assets/skillbridge-cover.png" alt="" width="1184" height="676" decoding="async" />
+              <video muted playsinline preload="none" disablepictureinpicture disableremoteplayback tabindex="-1" data-video-src="./assets/skillbridge-motion/motion.mp4"></video>
+            </div>
+            <div class="project-copy">
+              <h3 id="skillbridge-title">SkillBridge</h3>
+              <p class="project-description" id="skillbridge-description">在本机统一浏览 Codex 的 Skills、记忆、规则和 MCP 配置，按需选入交接包，导出资料文件与提示词，让下一位 Agent 接着工作。</p>
+              <div class="project-tags" aria-label="项目标签"><span>Agent 工具</span><span>资料交接</span><span>本地优先</span></div>
+            </div>
+            <a class="project-hitarea" href="https://brin666.github.io/skillbridge-gui/" aria-label="访问 SkillBridge 官网" aria-describedby="skillbridge-description"></a>
+          </article>
+
+          <article class="project-showcase plasmolysis-project-showcase" aria-labelledby="plasmolysis-title">
+            <div class="project-visual plasmolysis-motion-visual" data-project-video-cover aria-hidden="true">
+              <img src="./assets/plasmolysis-cover.png" alt="" width="1440" height="823" decoding="async" />
+              <video muted playsinline preload="none" disablepictureinpicture disableremoteplayback tabindex="-1" data-video-src="./assets/plasmolysis-motion/motion.mp4"></video>
+            </div>
+            <div class="project-copy">
+              <h3 id="plasmolysis-title">质壁分离与复原</h3>
+              <p class="project-description" id="plasmolysis-description">在手绘实验台上制作洋葱表皮装片、换液并进行模拟显微观察，对照细胞的初态、分离与复原。支持三档蔗糖浓度、中英切换和自动演示。</p>
+              <div class="project-tags" aria-label="项目标签"><span>生物教学</span><span>交互实验</span><span>中英双语</span></div>
+            </div>
+            <a class="project-hitarea" href="https://brin666.github.io/plasmolysis-lab/" aria-label="体验质壁分离与复原交互实验" aria-describedby="plasmolysis-description"></a>
+          </article>
 
           <article class="project-showcase physics-apparatus-showcase" aria-labelledby="physics-apparatus-title">
             <div class="project-visual physics-motion-visual" data-engine-motion aria-hidden="true">
@@ -226,29 +254,6 @@
 
         <section class="skills content-section content-panel" id="skills" role="tabpanel" aria-labelledby="tab-skills" hidden>
           <div class="section-heading"><span class="section-index">03</span><span class="section-slash">/</span><h2 id="skills-title">Skill</h2></div>
-
-          <article class="skill-showcase" aria-labelledby="skillbridge-title">
-            <div class="skill-visual" aria-hidden="true">
-              <div class="skill-motion-layer">
-                <img class="skill-network-image" src="./assets/skillbridge-network-transparent-CCi8uiFF.png" alt="" decoding="async" />
-                <svg class="skill-flow" viewBox="0 0 350 200" preserveAspectRatio="none" aria-hidden="true">
-                  <path class="skill-flow-path skill-flow-path--blue" d="M 116 62 C 131 63 129 79 145 86" />
-                  <path class="skill-flow-path skill-flow-path--orange" d="M 274 62 C 257 64 259 79 246 86" />
-                  <path class="skill-flow-path skill-flow-path--green" d="M 116 140 C 132 139 130 122 145 115" />
-                  <path class="skill-flow-path skill-flow-path--purple" d="M 274 140 C 258 138 259 122 246 115" />
-                </svg>
-              </div>
-              <span class="skill-hub-pulse"></span>
-            </div>
-
-            <div class="skill-copy">
-              <div class="project-kicker"><span class="kicker-year">2026</span></div>
-              <h3 id="skillbridge-title">SkillBridge</h3>
-              <p class="project-description" id="skillbridge-description">把分散在不同 AI Agent 中的 Skills 放到同一处：发现、查看和管理，再经过预检安全同步。它只在本地运行。</p>
-              <div class="project-tags" aria-label="SkillBridge 特点"><span>AI Agents</span><span>Skill 管理</span><span>安全同步</span></div>
-            </div>
-            <a class="skill-hitarea" href="https://github.com/brin666/skillbridge" target="_blank" rel="noopener noreferrer" aria-label="在新标签页打开 SkillBridge 的 GitHub 仓库" aria-describedby="skillbridge-description"></a>
-          </article>
 
           <article class="skill-showcase article-sticker-showcase" aria-labelledby="article-sticker-title">
             <div class="skill-visual article-sticker-visual" aria-hidden="true">

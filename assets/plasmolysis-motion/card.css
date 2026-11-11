@@ -1,0 +1,7 @@
+.plasmolysis-motion-visual { background: #f7f2e7; }
+.plasmolysis-motion-visual img,
+.plasmolysis-motion-visual video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.plasmolysis-motion-visual video { opacity: 0; transition: opacity .16s ease; pointer-events: none; }
+.plasmolysis-motion-visual[data-video-state="playing"] video,
+.plasmolysis-motion-visual[data-video-state="ended"] video { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .plasmolysis-motion-visual video { display: none; transition: none; } }
